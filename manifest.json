@@ -1,0 +1,10 @@
+{
+	"id": "flomo-importer",
+	"name": "Flomo Importer",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Import flomo exported files to Obsidian",
+	"author": "xiaohaixi",
+	"authorUrl": "",
+	"isDesktopOnly": true
+}

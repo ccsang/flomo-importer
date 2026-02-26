@@ -1,0 +1,13 @@
+/* Flomo Importer Styles */
+
+.flomo-import-modal {
+    padding: 20px;
+}
+
+.flomo-import-modal h2 {
+    margin-bottom: 20px;
+}
+
+.flomo-import-modal .setting-item {
+    margin: 10px 0;
+}
